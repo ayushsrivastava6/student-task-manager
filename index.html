@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>Student Task Manager</h1>
+    </header>
+    <main>
+        <form id="taskForm">
+            <div>
+                <label for="title">Task title</label>
+                <input type="text" name="title" id="title" placeholder="Enter task title" required>
+            </div>
+            <div>
+                <label for="category">Category</label>
+                <select name="category" id="category" required>
+                    <option value="">Select category</option>
+                    <option value="study">Study</option>
+                    <option value="assignment">Assignment</option>
+                    <option value="personal">Personal</option>
+                </select>
+            </div>
+            <div>
+                <label for="priority">Priority</label>
+                <select name="priority" id="priority" required>
+                    <option value="">Select priority</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <div>
+                <label for="description">Description</label>
+                <textarea name="description" id="description" rows="3" placeholder="Optional description"></textarea>
+            </div>
+            <div>
+                <label for="date">Due date</label>
+                <input type="date" name="date" id="date" required>
+            </div>
+            <button type="submit">Submit</button>
+            
+        </form>
+
+        <section id="filters">
+            <button type="button" data-filter="all">All</button>
+            <button type="button" data-filter="pending">Pending</button>
+            <button type="button" data-filter="completed">Completed</button>
+        </section>
+
+        <section id="taskList">
+            <h2>Your Tasks</h2>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
